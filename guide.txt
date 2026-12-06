@@ -1,0 +1,3 @@
+Requriments:Python 3.12.10
+
+create 2  files called :results.txt on your desktop and make a new one called shorts_to_txt.py
