@@ -2,4 +2,6 @@ Requriments:Python 3.12.10
 
 create 2  files called :results.txt on your desktop and make a new one called shorts_to_txt.py
 
+install py -3.12 -m pip install yt-dl
+
 run  py -3.12 "C:\Users\your username\Desktop\shorts_to_txt.py" --per-query 50 --interval 10 in cmd
